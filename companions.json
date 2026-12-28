@@ -113,6 +113,24 @@
       "screenshot": "screenshots/skyrim-dual-screen.png"
     },
     {
+      "id": "skyrim-web-monitor",
+      "name": "Skyrim Web Monitor",
+      "version": "0.1.18",
+      "author": "andreyvelsk, Ckw25 (map)",
+      "description": "Stats, inventory, magic, hotkeys, quests and the map from SkyrimWebMonitor on the bottom screen; tap to equip, use or favorite. Needs SKSE, the Address Library and the SkyrimWebSocket plugin (installed automatically from its official release).",
+      "games": [
+        489830
+      ],
+      "gameNames": {"489830": "The Elder Scrolls V: Skyrim Special Edition"},
+      "permissions": [
+        "commands",
+        "game-files:read"
+      ],
+      "url": "https://github.com/andreyvelsk/SkyrimWebMonitor/releases/download/v0.1.18/skyrim-web-monitor-0.1.18.ddcompanion",
+      "sha256": "42ac5a834e5bb13a3dab3024f8ce79e42070bd6ddf21e77f98ef9b9485401ded",
+      "size": 554674
+    },
+    {
       "id": "source-console",
       "name": "Source Console",
       "version": "1.0.1",
