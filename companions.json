@@ -166,6 +166,25 @@
       "sha256": "1a439a9ebc3e1b5a33189a7753b2f47bad7e31f50f2e543f481959bb857eb0c7",
       "size": 10008,
       "screenshot": "screenshots/thor-pipboy.png"
+    },
+    {
+      "id": "well-dweller-ds",
+      "name": "Well Dweller DS",
+      "version": "0.2.5",
+      "author": "andreyvelsk",
+      "description": "Live explored map of Well Dweller in grid or painted style, with your position and live map markers; hold a save-tent marker to fast travel.",
+      "games": [
+        3699590
+      ],
+      "gameNames": {"3699590": "Well Dweller"},
+      "permissions": [
+        "commands",
+        "game-files:read"
+      ],
+      "url": "https://github.com/andreyvelsk/Well-Dweller-DS/releases/download/v0.2.5/well-dweller-ds-0.2.5.ddcompanion",
+      "sha256": "6f2f0fb9442be361e5da633512c0f22c08634c8843dbfe54b6d736837fb73807",
+      "size": 161388,
+      "screenshot": "screenshots/well-dweller-ds.png"
     }
   ]
 }
